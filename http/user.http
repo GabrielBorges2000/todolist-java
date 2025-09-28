@@ -1,0 +1,14 @@
+@baseUrl = http://localhost:3333
+
+
+### 
+
+@name = Create User
+POST  {{baseUrl}}/users
+Content-Type: application/json
+
+{
+    "username": "gabriel",
+    "name": "Gabriel Borges Oliveira",
+    "password": "Biel@2000_"
+}

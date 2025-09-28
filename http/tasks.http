@@ -1,0 +1,55 @@
+@baseUrl = http://localhost:3333
+@token = Z2FicmllbDokMmEkMTIkWEtVQ2tFSGxpR1pjd0ROZUtwNzV5ZU12ejZtYmJJY0IuUlh1aUNuR2dlT1ZLMG1wTFhxRzI=
+@taskId = cb477de2-db20-4e17-999e-b731763cfd7d
+
+### 
+
+@name = Get All task by user 
+GET  {{baseUrl}}/tasks
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+###
+@name = Get task by Id
+GET {{baseUrl}}/tasks/{{taskId}}
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+
+### 
+
+@name = Create Task with user basic authentication
+POST  {{baseUrl}}/tasks
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+    "description": "Tarefa para teste",
+    "title": "Tarefa de teste",
+    "priority": "HIGH",
+    "startAt": "2025-07-10T20:19:00",
+    "endAt": "2025-07-10T20:19:00"
+}
+
+
+###
+
+@name = Update Task By Id
+PUT  {{baseUrl}}/tasks/{{taskId}}
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+    "description": "Mudando a descrição de uma task",
+    "title": "Criar um Saas",
+    "priority": "Alta",
+    "startAt": "2025-07-10T20:19:00",
+    "endAt": "2025-07-10T20:19:00"
+}
+
+###
+
+@name = Delete Task By Id
+DELETE  {{baseUrl}}/tasks/{{taskId}}
+Authorization: Bearer {{token}}
+Content-Type: application/json
